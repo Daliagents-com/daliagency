@@ -40,10 +40,10 @@ const DaliAnimation = dynamic(
 
 /** Homepage section anchors that match real `id`s on the page. */
 const homeHrefs = [
-  "/#projects",
-  "/#agent-solutions",
+  "/#how",
+  "/#pricing",
   "/blog",
-  "/#services",
+  "/#projects",
   "/#about",
 ] as const;
 

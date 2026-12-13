@@ -135,7 +135,7 @@ export type HomeCopy = {
 export const homeCopy: Record<Locale, HomeCopy> = {
   en: {
     navigation: {
-      home: ["Projects", "Solutions", "Blog", "Services", "About"],
+      home: ["How it works", "Pricing", "Blog", "Projects", "About"],
       solutions: ["Solutions", "Process", "Blog", "Proof", "About"],
       startAudit: "Start audit",
       openMenu: "Open navigation menu",
@@ -157,15 +157,15 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       resources: "Resources",
     },
     hero: {
-      title: "A 100× improvement,",
-      bridge: "or we",
-      accent: "don't build it.",
-      lead: "Production AI agents for service businesses, built inside your tools. One written acceptance test - no pass, no pay.",
+      title: "Every lead answered",
+      bridge: "in 30 seconds,",
+      accent: "day and night.",
+      lead: "An AI administrator for WhatsApp, Telegram and Instagram. It replies, qualifies and books clients into your calendar - you pay after the pilot passes a written test.",
       primaryCta: "Book a free audit",
       secondaryCta: "See the work",
-      dashboardOffer: "Ready core · $199/mo",
+      dashboardOffer: "AI administrator · from $199/mo",
       dashboardOfferCta: "Start",
-      visualLine: "Automation built on a multi-agent system.",
+      visualLine: "An AI administrator for WhatsApp, Telegram and Instagram. It replies, qualifies and books clients into your calendar - you pay after the pilot passes a written test.",
       scroll: "Scroll",
     },
 
@@ -386,7 +386,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
   },
   ru: {
     navigation: {
-      home: ["Проекты", "Решения", "Блог", "Услуги", "О нас"],
+      home: ["Как работает", "Цена", "Блог", "Проекты", "О нас"],
       solutions: ["Решения", "Процесс", "Блог", "Кейсы", "О нас"],
       startAudit: "Начать аудит",
       openMenu: "Открыть меню навигации",
@@ -408,15 +408,15 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       resources: "Ресурсы",
     },
     hero: {
-      title: "В 100 раз лучше -",
-      bridge: "или мы",
-      accent: "не берёмся.",
-      lead: "AI-агенты для сервисного бизнеса в ваших инструментах. Один процесс, один письменный тест - не прошёл, не платите.",
+      title: "Ответ на каждую заявку",
+      bridge: "за 30 секунд,",
+      accent: "днём и ночью.",
+      lead: "AI-администратор для WhatsApp, Telegram и Instagram. Отвечает клиентам, уточняет запрос и записывает их к вам в календарь - а платите вы после того, как пилот прошёл письменный тест.",
       primaryCta: "Получить бесплатный аудит",
       secondaryCta: "Смотреть работы",
-      dashboardOffer: "Готовое ядро · $199/мес",
+      dashboardOffer: "AI-администратор · от $199/мес",
       dashboardOfferCta: "Начать",
-      visualLine: "Автоматизация на мультиагентной системе.",
+      visualLine: "AI-администратор для WhatsApp, Telegram и Instagram. Отвечает клиентам, уточняет запрос и записывает их к вам в календарь - а платите вы после того, как пилот прошёл письменный тест.",
       scroll: "Листайте",
     },
 
@@ -637,7 +637,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
   },
   ge: {
     navigation: {
-      home: ["პროექტები", "გადაწყვეტილებები", "ბლოგი", "სერვისები", "ჩვენ შესახებ"],
+      home: ["როგორ მუშაობს", "ფასი", "ბლოგი", "პროექტები", "ჩვენ შესახებ"],
       solutions: ["გადაწყვეტილებები", "პროცესი", "ბლოგი", "ნამუშევრები", "ჩვენ შესახებ"],
       startAudit: "აუდიტის დაწყება",
       openMenu: "ნავიგაციის მენიუს გახსნა",
@@ -659,15 +659,15 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       resources: "რესურსები",
     },
     hero: {
-      title: "100× გაუმჯობესება,",
-      bridge: "ან საქმეს",
-      accent: "არ ვიწყებთ.",
-      lead: "Production AI აგენტები სერვისული ბიზნესებისთვის. ერთი workflow, ერთი წერილობითი acceptance test - თუ ვერ გაიარა, არ იხდით.",
+      title: "პასუხი ყველა მოთხოვნაზე",
+      bridge: "30 წამში,",
+      accent: "დღე და ღამე.",
+      lead: "AI ადმინისტრატორი WhatsApp-ის, Telegram-ისა და Instagram-ისთვის. პასუხობს კლიენტებს, აზუსტებს მოთხოვნას და ჩაწერს მათ თქვენს კალენდარში - იხდით მას შემდეგ, რაც პილოტი წერილობით ტესტს ჩააბარებს.",
       primaryCta: "უფასო აუდიტის დაჯავშნა",
       secondaryCta: "იხილეთ ნამუშევრები",
-      dashboardOffer: "მზა ბირთვი · $199/თვე",
+      dashboardOffer: "AI ადმინისტრატორი · $199/თვე-დან",
       dashboardOfferCta: "დაწყება",
-      visualLine: "ავტომატიზაცია მრავალაგენტიან სისტემაზე.",
+      visualLine: "AI ადმინისტრატორი WhatsApp-ის, Telegram-ისა და Instagram-ისთვის. პასუხობს კლიენტებს, აზუსტებს მოთხოვნას და ჩაწერს მათ თქვენს კალენდარში - იხდით მას შემდეგ, რაც პილოტი წერილობით ტესტს ჩააბარებს.",
       scroll: "გადაახვიეთ",
     },
 
@@ -888,7 +888,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
   },
   arm: {
     navigation: {
-      home: ["Նախագծեր", "Լուծումներ", "Բլոգ", "Ծառայություններ", "Մեր մասին"],
+      home: ["Ինչպես է աշխատում", "Գին", "Բլոգ", "Նախագծեր", "Մեր մասին"],
       solutions: ["Լուծումներ", "Գործընթաց", "Բլոգ", "Նախագծեր", "Մեր մասին"],
       startAudit: "Սկսել աուդիտը",
       openMenu: "Բացել նավիգացիոն ընտրացանկը",
@@ -910,15 +910,15 @@ export const homeCopy: Record<Locale, HomeCopy> = {
       resources: "Ռեսուրսներ",
     },
     hero: {
-      title: "100× բարելավում,",
-      bridge: "կամ մենք",
-      accent: "չենք կառուցում։",
-      lead: "Production AI գործակալներ ծառայությունների բիզնեսների համար։ Մեկ workflow, մեկ գրավոր acceptance test - չի անցել, չեք վճարում։",
+      title: "Պատասխան յուրաքանչյուր հայտին",
+      bridge: "30 վայրկյանում,",
+      accent: "օր ու գիշեր։",
+      lead: "AI ադմինիստրատոր WhatsApp-ի, Telegram-ի և Instagram-ի համար։ Պատասխանում է հաճախորդներին, ճշտում հարցումը և գրանցում նրանց ձեր օրացույցում - վճարում եք պիլոտի գրավոր թեստից հետո։",
       primaryCta: "Ամրագրել անվճար աուդիտ",
       secondaryCta: "Տեսնել աշխատանքները",
-      dashboardOffer: "Պատրաստի միջուկ · $199/ամիս",
+      dashboardOffer: "AI ադմինիստրատոր · $199/ամիս-ից",
       dashboardOfferCta: "Սկսել",
-      visualLine: "Ավտոմատացում բազմագործակալ համակարգով։",
+      visualLine: "AI ադմինիստրատոր WhatsApp-ի, Telegram-ի և Instagram-ի համար։ Պատասխանում է հաճախորդներին, ճշտում հարցումը և գրանցում նրանց ձեր օրացույցում - վճարում եք պիլոտի գրավոր թեստից հետո։",
       scroll: "Ոլորեք",
     },
 

@@ -7,7 +7,13 @@ import {
   AcceptanceProtocol,
   Alternatives,
 } from "@/Components/Home/Argument";
-import DesignSprints from "@/Components/Home/DesignSprints";
+import {
+  FinalCta,
+  HowItWorks,
+  LeadLeaks,
+  MainOffer,
+  OfferFaq,
+} from "@/Components/Home/Offer/OfferSections";
 import {
   isLocale,
   localizedLocales,
@@ -33,9 +39,9 @@ const localizedMetadata: Record<
   { title: string; description: string; keywords: string[] }
 > = {
   ru: {
-    title: "Dali - агентские ИИ-системы и agent-first продукты",
+    title: "Dali - AI-администратор, который отвечает на каждую заявку за 30 секунд",
     description:
-      "Dali проектирует production AI-агенты, workflow automation, agent-first продукты, vibe-code rescue и GEO/SEO-видимость вокруг реальных бизнес-процессов.",
+      "Dali делает AI-агентов для сервисного бизнеса: AI-администратор для WhatsApp, Telegram и Instagram отвечает клиентам, уточняет запрос и записывает их 24/7. От $199/мес, настройка включена; оплата после двухнедельного пилота с письменным тестом. Тбилиси, Грузия.",
     keywords: [
       "AI агентские системы",
       "production AI агенты",
@@ -47,9 +53,9 @@ const localizedMetadata: Record<
     ],
   },
   ge: {
-    title: "Dali - AI agent systems და production ავტომატიზაცია",
+    title: "Dali - AI ადმინისტრატორი, რომელიც ყველა მოთხოვნას 30 წამში პასუხობს",
     description:
-      "Dali ქმნის production AI აგენტებს, workflow ავტომატიზაციას, agent-first პროდუქტებს, vibe-code rescue-ს და GEO/SEO ხილვადობას.",
+      "Dali ქმნის AI აგენტებს სერვისული ბიზნესისთვის: AI ადმინისტრატორი WhatsApp-ის, Telegram-ისა და Instagram-ისთვის პასუხობს კლიენტებს და ჩაწერს მათ 24/7. $199/თვე-დან, დაყენება შედის; გადახდა ორკვირიანი პილოტის წერილობითი ტესტის შემდეგ. თბილისი.",
     keywords: [
       "AI agent systems",
       "production AI agents",
@@ -59,9 +65,9 @@ const localizedMetadata: Record<
     ],
   },
   arm: {
-    title: "Dali - AI agent systems և production ավտոմատացում",
+    title: "Dali - AI ադմինիստրատոր, որը պատասխանում է յուրաքանչյուր հայտին 30 վայրկյանում",
     description:
-      "Dali-ն կառուցում է production AI գործակալներ, workflow ավտոմատացում, agent-first արտադրանք, vibe-code rescue և GEO/SEO տեսանելիություն։",
+      "Dali-ն ստեղծում է AI գործակալներ ծառայությունների բիզնեսի համար. AI ադմինիստրատորը WhatsApp-ում, Telegram-ում և Instagram-ում պատասխանում է հաճախորդներին և գրանցում նրանց 24/7։ $199/ամիս-ից, կարգավորումը ներառված է։ Թբիլիսի։",
     keywords: [
       "AI agent systems",
       "production AI agents",
@@ -98,6 +104,7 @@ export async function generateMetadata({
         ru: "/ru",
         ka: "/ge",
         hy: "/arm",
+        "x-default": "/",
       },
     },
   };
@@ -113,11 +120,15 @@ export default async function LocalizedHome({ params }: LocalizedHomeProps) {
   return (
     <main>
       <Hero locale={locale} />
-      <DesignSprints locale={locale} />
+      <LeadLeaks locale={locale} />
+      <HowItWorks locale={locale} />
       <AcceptanceProtocol locale={locale} />
+      <MainOffer locale={locale} />
       <Alternatives locale={locale} />
+      <OfferFaq locale={locale} />
       <Projects locale={locale} />
       <About locale={locale} />
+      <FinalCta locale={locale} />
     </main>
   );
 }

@@ -6,7 +6,13 @@ import {
   AcceptanceProtocol,
   Alternatives,
 } from "../../Components/Home/Argument";
-import DesignSprints from "../../Components/Home/DesignSprints";
+import {
+  FinalCta,
+  HowItWorks,
+  LeadLeaks,
+  MainOffer,
+  OfferFaq,
+} from "@/Components/Home/Offer/OfferSections";
 import { absoluteUrl } from "@/lib/seo/site";
 
 // Prerender + CDN-friendly HTML (no headers()/cookies in this tree).
@@ -32,9 +38,9 @@ const homeKeywords = [
   "AI visibility systems",
 ];
 
-const title = "Dali - AI Agent Systems & Agent-First Products";
+const title = "Dali - AI administrator that answers every lead in 30 seconds";
 const description =
-  "Dali designs production AI agents, workflow automation, agent-first products, vibe-code rescue, and GEO/SEO visibility systems around real business operations.";
+  "Dali builds AI agents for service businesses: an AI administrator for WhatsApp, Telegram and Instagram that replies, qualifies and books clients 24/7. From $199/mo, setup included; you pay after a two-week pilot passes a written test. Tbilisi, Georgia.";
 
 export const metadata: Metadata = {
   title,
@@ -68,11 +74,15 @@ export default function Home() {
   return (
     <main>
       <Hero locale="en" />
-      <DesignSprints locale="en" />
+      <LeadLeaks locale="en" />
+      <HowItWorks locale="en" />
       <AcceptanceProtocol locale="en" />
+      <MainOffer locale="en" />
       <Alternatives locale="en" />
+      <OfferFaq locale="en" />
       <Projects locale="en" />
       <About locale="en" />
+      <FinalCta locale="en" />
     </main>
   );
 }

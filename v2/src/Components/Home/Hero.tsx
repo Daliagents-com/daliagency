@@ -1,10 +1,11 @@
 // Purpose: Homepage hero - server shell for LCP title/CTAs + client motion island.
-// Scope: 100× vision + one support line + dashboard. Brand logo flies to nav.
+// Scope: outcome headline + one offer line + messenger CTAs + dashboard.
+// Brand logo flies to nav.
 
 import { homeCopy } from "@/i18n/home";
 import { localizePath, type Locale } from "@/i18n/config";
 import { onestText } from "@/assets/fonts";
-import ConsultationTrigger from "@/Components/Consultation/ConsultationTrigger";
+import ContactButtons from "@/Components/Home/Offer/ContactButtons";
 import HeroMotion from "@/Components/Home/HeroMotion";
 
 const titleSize: Record<Locale, string> = {
@@ -50,9 +51,7 @@ export default function Hero({ locale = "en" }: { locale?: Locale }) {
         {copy.visualLine}
       </p>
 
-      <ConsultationTrigger source="hero-consultation" className="sr-only">
-        {copy.secondaryCta}
-      </ConsultationTrigger>
+      <ContactButtons locale={locale} source="hero-consultation" align="center" />
     </div>
   );
 
