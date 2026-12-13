@@ -159,7 +159,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
     hero: {
       title: "Every lead answered",
       bridge: "in 30 seconds,",
-      accent: "day and night.",
+      accent: "24/7.",
       lead: "An AI administrator for WhatsApp, Telegram and Instagram. It replies, qualifies and books clients into your calendar - you pay after the pilot passes a written test.",
       primaryCta: "Book a free audit",
       secondaryCta: "See the work",
@@ -410,7 +410,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
     hero: {
       title: "Ответ на каждую заявку",
       bridge: "за 30 секунд,",
-      accent: "днём и ночью.",
+      accent: "24/7.",
       lead: "AI-администратор для WhatsApp, Telegram и Instagram. Отвечает клиентам, уточняет запрос и записывает их к вам в календарь - а платите вы после того, как пилот прошёл письменный тест.",
       primaryCta: "Получить бесплатный аудит",
       secondaryCta: "Смотреть работы",
@@ -661,7 +661,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
     hero: {
       title: "პასუხი ყველა მოთხოვნაზე",
       bridge: "30 წამში,",
-      accent: "დღე და ღამე.",
+      accent: "24/7.",
       lead: "AI ადმინისტრატორი WhatsApp-ის, Telegram-ისა და Instagram-ისთვის. პასუხობს კლიენტებს, აზუსტებს მოთხოვნას და ჩაწერს მათ თქვენს კალენდარში - იხდით მას შემდეგ, რაც პილოტი წერილობით ტესტს ჩააბარებს.",
       primaryCta: "უფასო აუდიტის დაჯავშნა",
       secondaryCta: "იხილეთ ნამუშევრები",
@@ -912,7 +912,7 @@ export const homeCopy: Record<Locale, HomeCopy> = {
     hero: {
       title: "Պատասխան յուրաքանչյուր հայտին",
       bridge: "30 վայրկյանում,",
-      accent: "օր ու գիշեր։",
+      accent: "24/7։",
       lead: "AI ադմինիստրատոր WhatsApp-ի, Telegram-ի և Instagram-ի համար։ Պատասխանում է հաճախորդներին, ճշտում հարցումը և գրանցում նրանց ձեր օրացույցում - վճարում եք պիլոտի գրավոր թեստից հետո։",
       primaryCta: "Ամրագրել անվճար աուդիտ",
       secondaryCta: "Տեսնել աշխատանքները",
