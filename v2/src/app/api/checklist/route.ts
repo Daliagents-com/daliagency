@@ -2,7 +2,7 @@
 // Delivery: notify studio inbox via webhook / Resend / FormSubmit cascade;
 // email the pack to the lead when Resend + a verified sender are configured.
 import { NextResponse } from "next/server";
-import { daliContactEmail } from "@/lib/contact";
+import { leadInboxEmail } from "@/lib/leadInbox";
 import {
   formatChecklistDelivery,
   formatChecklistNotification,
@@ -30,7 +30,7 @@ async function notifyStudio(payload: ChecklistRequestPayload) {
           ...payload,
           subject: mail.subject,
           text: mail.text,
-          to: daliContactEmail,
+          to: leadInboxEmail(),
         }),
       });
       if (!res.ok) throw new Error(`Webhook failed: ${res.status}`);
@@ -52,7 +52,7 @@ async function notifyStudio(payload: ChecklistRequestPayload) {
         },
         body: JSON.stringify({
           from,
-          to: [daliContactEmail],
+          to: [leadInboxEmail()],
           reply_to: payload.email,
           subject: mail.subject,
           text: mail.text,
@@ -70,7 +70,7 @@ async function notifyStudio(payload: ChecklistRequestPayload) {
 
   // Last-resort path, mirrors /api/consultation.
   const res = await fetch(
-    `https://formsubmit.co/ajax/${encodeURIComponent(daliContactEmail)}`,
+    `https://formsubmit.co/ajax/${encodeURIComponent(leadInboxEmail())}`,
     {
       method: "POST",
       headers: {
@@ -117,7 +117,7 @@ async function sendPackToLead(payload: ChecklistRequestPayload) {
       body: JSON.stringify({
         from,
         to: [payload.email],
-        reply_to: daliContactEmail,
+        reply_to: leadInboxEmail(),
         subject: mail.subject,
         text: mail.text,
       }),

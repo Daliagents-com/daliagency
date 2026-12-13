@@ -1,8 +1,8 @@
 // Purpose: Accept on-site consultation form submissions without leaving the site.
 // Delivery: webhook / Resend if configured, else FormSubmit AJAX to dali inbox.
 import { NextResponse } from "next/server";
+import { leadInboxEmail } from "@/lib/leadInbox";
 import {
-  daliContactEmail,
   formatConsultationAutoReply,
   formatConsultationEmail,
   validateConsultationPayload,
@@ -30,7 +30,7 @@ async function deliverLead(payload: ConsultationPayload) {
           ...payload,
           subject: mail.subject,
           text: mail.text,
-          to: daliContactEmail,
+          to: leadInboxEmail(),
         }),
       });
       if (!res.ok) throw new Error(`Webhook failed: ${res.status}`);
@@ -52,7 +52,7 @@ async function deliverLead(payload: ConsultationPayload) {
         },
         body: JSON.stringify({
           from,
-          to: [daliContactEmail],
+          to: [leadInboxEmail()],
           reply_to: payload.email,
           subject: mail.subject,
           text: mail.text,
@@ -70,7 +70,7 @@ async function deliverLead(payload: ConsultationPayload) {
 
   // Last-resort path: FormSubmit (first submission may require inbox confirmation).
   const res = await fetch(
-    `https://formsubmit.co/ajax/${encodeURIComponent(daliContactEmail)}`,
+    `https://formsubmit.co/ajax/${encodeURIComponent(leadInboxEmail())}`,
     {
       method: "POST",
       headers: {
@@ -124,7 +124,7 @@ async function sendAutoReply(payload: ConsultationPayload) {
       body: JSON.stringify({
         from,
         to: [payload.email],
-        reply_to: daliContactEmail,
+        reply_to: leadInboxEmail(),
         subject: mail.subject,
         text: mail.text,
       }),
