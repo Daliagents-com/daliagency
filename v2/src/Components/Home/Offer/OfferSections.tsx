@@ -1,5 +1,5 @@
 // Purpose: Home conversion path after the hero - which agents we build, how the
-// pilot works, the one main offer, FAQ (with FAQPage data), closing CTA.
+// pilot works, typical pilot scenarios, the one main offer, FAQ (with FAQPage data), closing CTA.
 // Scope: Server components, no motion; copy in i18n/offer.ts.
 import Link from "next/link";
 import Container from "@/Components/Container/Container";
@@ -67,6 +67,42 @@ export function HowItWorks({ locale = "en" }: SectionProps) {
               </li>
             ))}
           </ol>
+        </div>
+      </Container>
+    </section>
+  );
+}
+
+export function PilotScenarios({ locale = "en" }: SectionProps) {
+  const copy = offerCopy[locale].cases;
+  return (
+    <section id="cases" className={styles.section} aria-labelledby="cases-title">
+      <Container wide>
+        <div className={styles.inner}>
+          <SectionHeader id="cases-title" label={copy.label} heading={copy.heading} />
+          <ul className={`${onestText.className} ${styles.cases}`}>
+            {copy.items.map((item) => (
+              <li key={item.title} className={styles.caseCard}>
+                <p className={styles.caseIndustry}>{item.industry}</p>
+                <h3 className={styles.cardTitle}>{item.title}</h3>
+                <dl className={styles.caseFacts}>
+                  <dt>{copy.beforeLabel}</dt>
+                  <dd>{item.before}</dd>
+                  <dt>{copy.agentLabel}</dt>
+                  <dd>{item.agent}</dd>
+                  <dt>{copy.testLabel}</dt>
+                  <dd>
+                    <ul className={styles.caseTests}>
+                      {item.tests.map((test) => (
+                        <li key={test}>{test}</li>
+                      ))}
+                    </ul>
+                  </dd>
+                </dl>
+              </li>
+            ))}
+          </ul>
+          <p className={`${onestText.className} ${styles.caseNote}`}>{copy.note}</p>
         </div>
       </Container>
     </section>

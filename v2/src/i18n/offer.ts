@@ -8,6 +8,15 @@ import type { Locale } from "@/i18n/config";
 
 type Item = { title: string; body: string };
 
+/** Typical pilot scenario - illustrative, not a client report. */
+type CaseScenario = {
+  industry: string;
+  title: string;
+  before: string;
+  agent: string;
+  tests: string[];
+};
+
 export type OfferCopy = {
   cta: {
     whatsapp: string;
@@ -18,6 +27,15 @@ export type OfferCopy = {
   };
   problem: { label: string; heading: string; items: Item[] };
   how: { label: string; heading: string; steps: Item[] };
+  cases: {
+    label: string;
+    heading: string;
+    note: string;
+    beforeLabel: string;
+    agentLabel: string;
+    testLabel: string;
+    items: CaseScenario[];
+  };
   pricing: {
     label: string;
     heading: string;
@@ -88,6 +106,57 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         {
           title: "Pay after the test",
           body: "The invoice is due only when every written condition passes. Then we add the next workflow or hand the system to your team.",
+        },
+      ],
+    },
+    cases: {
+      label: "Pilot scenarios",
+      heading: "What a 14-day pilot looks like in practice.",
+      note: "Typical pilot scenarios, not client reports. We publish real cases with our clients' permission.",
+      beforeLabel: "Typical situation",
+      agentLabel: "What the agent does",
+      testLabel: "Acceptance test",
+      items: [
+        {
+          industry: "Dental clinic",
+          title: "Replies and bookings in WhatsApp and Instagram",
+          before: "Messages wait for hours; evening and weekend requests go unanswered.",
+          agent: "Answers prices and free slots, books the visit into the calendar and passes medical questions to the administrator.",
+          tests: [
+            "At least 90% correct answers on 50 real conversations",
+            "First reply in under one minute",
+            "No booking outside the clinic's schedule rules",
+          ],
+        },
+        {
+          industry: "Real estate agency",
+          title: "Lead qualification into the CRM",
+          before: "Brokers spend hours on leads with no budget or wrong area.",
+          agent: "Asks budget, area and timing in Telegram or Instagram, creates the lead in the CRM and sends hot leads to a broker.",
+          tests: [
+            "Matches the broker's assessment on at least 85% of 100 past leads",
+            "Every lead in the CRM has budget, area and timing",
+          ],
+        },
+        {
+          industry: "Online school",
+          title: "Sales assistant in Telegram",
+          before: "Applications go cold before payment; managers answer the same questions about the course.",
+          agent: "Answers questions about the program, dates and price, and follows up on unpaid applications.",
+          tests: [
+            "Zero wrong prices or dates on 40 real questions",
+            "Follow-up within one hour on every unpaid application",
+          ],
+        },
+        {
+          industry: "Distribution company",
+          title: "Invoices from email into the accounting system",
+          before: "An accountant retypes dozens of supplier invoices every day.",
+          agent: "Reads invoices from the inbox, extracts the fields and enters them; doubtful documents go to a person.",
+          tests: [
+            "At least 98% of fields correct on 200 real invoices",
+            "Every doubtful document is flagged, never entered silently",
+          ],
         },
       ],
     },
@@ -200,6 +269,57 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         },
       ],
     },
+    cases: {
+      label: "Сценарии пилота",
+      heading: "Как выглядит пилот за 14 дней на практике.",
+      note: "Типовые сценарии пилота, а не отчёты клиентов. Реальные кейсы публикуем с разрешения клиентов.",
+      beforeLabel: "Типичная ситуация",
+      agentLabel: "Что делает агент",
+      testLabel: "Приёмочный тест",
+      items: [
+        {
+          industry: "Стоматология",
+          title: "Ответы и запись в WhatsApp и Instagram",
+          before: "Сообщения ждут ответа часами, вечерние и выходные заявки остаются без ответа.",
+          agent: "Называет цены и свободное время, записывает в календарь, медицинские вопросы передаёт администратору.",
+          tests: [
+            "Не меньше 90% верных ответов на 50 реальных переписках",
+            "Первый ответ быстрее чем за минуту",
+            "Ни одной записи вне правил расписания клиники",
+          ],
+        },
+        {
+          industry: "Агентство недвижимости",
+          title: "Квалификация лидов в CRM",
+          before: "Брокеры тратят часы на лидов без бюджета или не из того района.",
+          agent: "Уточняет бюджет, район и сроки в Telegram или Instagram, создаёт лида в CRM и передаёт горячих брокеру.",
+          tests: [
+            "Совпадает с оценкой брокера минимум на 85% из 100 прошлых лидов",
+            "У каждого лида в CRM есть бюджет, район и сроки",
+          ],
+        },
+        {
+          industry: "Онлайн-школа",
+          title: "Помощник продаж в Telegram",
+          before: "Заявки остывают до оплаты, менеджеры отвечают на одни и те же вопросы о курсе.",
+          agent: "Отвечает на вопросы о программе, датах и цене, напоминает тем, кто оставил заявку и не оплатил.",
+          tests: [
+            "Ноль неверных цен и дат на 40 реальных вопросах",
+            "Напоминание в течение часа по каждой неоплаченной заявке",
+          ],
+        },
+        {
+          industry: "Дистрибьютор",
+          title: "Счета из почты в учётную систему",
+          before: "Бухгалтер каждый день вручную перепечатывает десятки счетов поставщиков.",
+          agent: "Читает счета из почты, извлекает поля и вносит их; сомнительные документы передаёт человеку.",
+          tests: [
+            "Не меньше 98% верных полей на 200 реальных счетах",
+            "Каждый сомнительный документ помечен, а не внесён молча",
+          ],
+        },
+      ],
+    },
     pricing: {
       label: "Цена",
       heading: "Фиксированная цена за каждый процесс.",
@@ -309,6 +429,57 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         },
       ],
     },
+    cases: {
+      label: "პილოტის სცენარები",
+      heading: "როგორ გამოიყურება 14-დღიანი პილოტი პრაქტიკაში.",
+      note: "ტიპური პილოტის სცენარები და არა კლიენტების ანგარიშები. რეალურ ქეისებს კლიენტების ნებართვით ვაქვეყნებთ.",
+      beforeLabel: "ტიპური სიტუაცია",
+      agentLabel: "რას აკეთებს აგენტი",
+      testLabel: "მიღების ტესტი",
+      items: [
+        {
+          industry: "სტომატოლოგია",
+          title: "პასუხები და ჩაწერა WhatsApp-სა და Instagram-ში",
+          before: "შეტყობინებები საათობით ელოდება, საღამოს და შაბათ-კვირის მოთხოვნები უპასუხოდ რჩება.",
+          agent: "ასახელებს ფასებს და თავისუფალ დროს, ჩაწერს კალენდარში, სამედიცინო კითხვებს ადმინისტრატორს გადასცემს.",
+          tests: [
+            "მინიმუმ 90% სწორი პასუხი 50 რეალურ მიმოწერაზე",
+            "პირველი პასუხი ერთ წუთზე ნაკლებ დროში",
+            "არც ერთი ჩაწერა კლინიკის განრიგის წესების გარეთ",
+          ],
+        },
+        {
+          industry: "უძრავი ქონების სააგენტო",
+          title: "ლიდების კვალიფიკაცია CRM-ში",
+          before: "ბროკერები საათებს ხარჯავენ ლიდებზე ბიუჯეტის გარეშე ან არასწორი უბნიდან.",
+          agent: "აზუსტებს ბიუჯეტს, უბანს და ვადებს Telegram-ში ან Instagram-ში, ქმნის ლიდს CRM-ში და ცხელ ლიდებს ბროკერს გადასცემს.",
+          tests: [
+            "ემთხვევა ბროკერის შეფასებას 100 წარსული ლიდიდან მინიმუმ 85%-ზე",
+            "CRM-ში ყველა ლიდს აქვს ბიუჯეტი, უბანი და ვადები",
+          ],
+        },
+        {
+          industry: "ონლაინ სკოლა",
+          title: "გაყიდვების ასისტენტი Telegram-ში",
+          before: "განაცხადები გადახდამდე ცივდება, მენეჯერები ერთსა და იმავე კითხვებს პასუხობენ.",
+          agent: "პასუხობს კითხვებს პროგრამაზე, თარიღებსა და ფასზე, შეახსენებს მათ, ვინც განაცხადი დატოვა და არ გადაიხადა.",
+          tests: [
+            "არც ერთი არასწორი ფასი ან თარიღი 40 რეალურ კითხვაზე",
+            "შეხსენება ერთ საათში ყოველ გადაუხდელ განაცხადზე",
+          ],
+        },
+        {
+          industry: "დისტრიბუტორი",
+          title: "ინვოისები ელფოსტიდან საბუღალტრო სისტემაში",
+          before: "ბუღალტერი ყოველდღე ხელით გადაწერს მომწოდებლების ათობით ინვოისს.",
+          agent: "კითხულობს ინვოისებს ელფოსტიდან, ამოიღებს ველებს და შეაქვს; საეჭვო დოკუმენტებს ადამიანს გადასცემს.",
+          tests: [
+            "მინიმუმ 98% სწორი ველი 200 რეალურ ინვოისზე",
+            "ყოველი საეჭვო დოკუმენტი მონიშნულია და არ შეიტანება ჩუმად",
+          ],
+        },
+      ],
+    },
     pricing: {
       label: "ფასი",
       heading: "ფიქსირებული ფასი თითოეულ პროცესზე.",
@@ -415,6 +586,57 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         {
           title: "Վճարում թեստից հետո",
           body: "Հաշիվը դուրս է գրվում միայն երբ բոլոր գրավոր պայմանները կատարված են։ Հետո ավելացնում ենք հաջորդ գործընթացը կամ համակարգը փոխանցում ձեր թիմին։",
+        },
+      ],
+    },
+    cases: {
+      label: "Պիլոտի սցենարներ",
+      heading: "Ինչպես է 14-օրյա պիլոտը գործնականում։",
+      note: "Տիպային պիլոտի սցենարներ, ոչ թե հաճախորդների հաշվետվություններ։ Իրական դեպքերը հրապարակում ենք հաճախորդների թույլտվությամբ։",
+      beforeLabel: "Տիպային իրավիճակ",
+      agentLabel: "Ինչ է անում գործակալը",
+      testLabel: "Ընդունման թեստ",
+      items: [
+        {
+          industry: "Ատամնաբուժություն",
+          title: "Պատասխաններ և գրանցում WhatsApp-ում և Instagram-ում",
+          before: "Հաղորդագրությունները ժամերով սպասում են, երեկոյան և հանգստյան օրերի հայտերը մնում են անպատասխան։",
+          agent: "Նշում է գները և ազատ ժամերը, գրանցում օրացույցում, բժշկական հարցերը փոխանցում ադմինիստրատորին։",
+          tests: [
+            "Առնվազն 90% ճիշտ պատասխան 50 իրական նամակագրության վրա",
+            "Առաջին պատասխանը մեկ րոպեից պակաս",
+            "Ոչ մի գրանցում կլինիկայի ժամանակացույցի կանոններից դուրս",
+          ],
+        },
+        {
+          industry: "Անշարժ գույքի գործակալություն",
+          title: "Լիդերի որակավորում CRM-ում",
+          before: "Բրոքերները ժամեր են ծախսում առանց բյուջեի կամ սխալ թաղամասի լիդերի վրա։",
+          agent: "Ճշտում է բյուջեն, թաղամասը և ժամկետները Telegram-ում կամ Instagram-ում, ստեղծում լիդ CRM-ում և տաք լիդերին փոխանցում բրոքերին։",
+          tests: [
+            "Համընկնում է բրոքերի գնահատականին 100 անցյալ լիդից առնվազն 85%-ում",
+            "CRM-ում յուրաքանչյուր լիդ ունի բյուջե, թաղամաս և ժամկետներ",
+          ],
+        },
+        {
+          industry: "Առցանց դպրոց",
+          title: "Վաճառքի օգնական Telegram-ում",
+          before: "Հայտերը սառչում են մինչև վճարումը, մենեջերները պատասխանում են նույն հարցերին։",
+          agent: "Պատասխանում է ծրագրի, ամսաթվերի և գնի մասին հարցերին, հիշեցնում նրանց, ովքեր հայտ են թողել և չեն վճարել։",
+          tests: [
+            "Ոչ մի սխալ գին կամ ամսաթիվ 40 իրական հարցում",
+            "Հիշեցում մեկ ժամվա ընթացքում յուրաքանչյուր չվճարված հայտի համար",
+          ],
+        },
+        {
+          industry: "Դիստրիբյուտոր",
+          title: "Հաշիվներ էլփոստից հաշվապահական համակարգ",
+          before: "Հաշվապահը ամեն օր ձեռքով վերագրում է մատակարարների տասնյակ հաշիվներ։",
+          agent: "Կարդում է հաշիվները էլփոստից, դուրս բերում դաշտերը և մուտքագրում. կասկածելի փաստաթղթերը փոխանցում է մարդուն։",
+          tests: [
+            "Առնվազն 98% ճիշտ դաշտեր 200 իրական հաշվի վրա",
+            "Յուրաքանչյուր կասկածելի փաստաթուղթ նշված է, ոչ թե լուռ մուտքագրված",
+          ],
         },
       ],
     },

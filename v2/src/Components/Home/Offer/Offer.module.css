@@ -87,6 +87,87 @@
   line-height: 1.55;
 }
 
+/* --- Pilot scenarios ---------------------------------------------- */
+
+.cases {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 860px) {
+  .cases {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+.caseCard {
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  background: #fff;
+  padding: 1.35rem 1.35rem 1.5rem;
+}
+
+.caseIndustry {
+  margin: 0 0 0.6rem;
+  color: var(--accent);
+  font-family: var(--font-technical);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.caseFacts {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.85rem 0 0;
+}
+
+.caseFacts dt {
+  margin-top: 0.55rem;
+  color: var(--text);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.caseFacts dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.96rem;
+  line-height: 1.5;
+}
+
+.caseTests {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.caseTests li {
+  position: relative;
+  padding-left: 1.4rem;
+  color: var(--text);
+}
+
+.caseTests li::before {
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+  content: "✓";
+}
+
+.caseNote {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 /* --- Main offer ---------------------------------------------------- */
 
 .offer {

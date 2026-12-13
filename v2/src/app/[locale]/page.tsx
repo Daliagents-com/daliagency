@@ -13,6 +13,7 @@ import {
   HowItWorks,
   MainOffer,
   OfferFaq,
+  PilotScenarios,
 } from "@/Components/Home/Offer/OfferSections";
 import {
   isLocale,
@@ -122,6 +123,7 @@ export default async function LocalizedHome({ params }: LocalizedHomeProps) {
       <Hero locale={locale} />
       <AgentUseCases locale={locale} />
       <HowItWorks locale={locale} />
+      <PilotScenarios locale={locale} />
       <AcceptanceProtocol locale={locale} />
       <MainOffer locale={locale} />
       <Alternatives locale={locale} />

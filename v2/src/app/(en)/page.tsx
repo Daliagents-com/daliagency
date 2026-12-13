@@ -12,6 +12,7 @@ import {
   HowItWorks,
   MainOffer,
   OfferFaq,
+  PilotScenarios,
 } from "@/Components/Home/Offer/OfferSections";
 import { absoluteUrl } from "@/lib/seo/site";
 
@@ -76,6 +77,7 @@ export default function Home() {
       <Hero locale="en" />
       <AgentUseCases locale="en" />
       <HowItWorks locale="en" />
+      <PilotScenarios locale="en" />
       <AcceptanceProtocol locale="en" />
       <MainOffer locale="en" />
       <Alternatives locale="en" />
