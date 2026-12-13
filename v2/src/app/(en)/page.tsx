@@ -8,8 +8,8 @@ import {
 } from "../../Components/Home/Argument";
 import {
   FinalCta,
+  AgentUseCases,
   HowItWorks,
-  LeadLeaks,
   MainOffer,
   OfferFaq,
 } from "@/Components/Home/Offer/OfferSections";
@@ -38,9 +38,9 @@ const homeKeywords = [
   "AI visibility systems",
 ];
 
-const title = "Dali - AI administrator that answers every lead in 30 seconds";
+const title = "Dali - custom AI agents for business, paid after they work";
 const description =
-  "Dali builds AI agents for service businesses: an AI administrator for WhatsApp, Telegram and Instagram that replies, qualifies and books clients 24/7. From $199/mo, setup included; you pay after a two-week pilot passes a written test. Tbilisi, Georgia.";
+  "Dali builds custom AI agents that take over whole business processes - lead response, sales, support, documents, voice - inside your tools. Fixed price from $1,900 per workflow; the invoice waits for a written acceptance test. Tbilisi, Georgia.";
 
 export const metadata: Metadata = {
   title,
@@ -74,7 +74,7 @@ export default function Home() {
   return (
     <main>
       <Hero locale="en" />
-      <LeadLeaks locale="en" />
+      <AgentUseCases locale="en" />
       <HowItWorks locale="en" />
       <AcceptanceProtocol locale="en" />
       <MainOffer locale="en" />

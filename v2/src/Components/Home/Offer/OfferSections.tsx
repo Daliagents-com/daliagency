@@ -1,4 +1,4 @@
-// Purpose: Home conversion path after the hero - where leads leak, how the
+// Purpose: Home conversion path after the hero - which agents we build, how the
 // pilot works, the one main offer, FAQ (with FAQPage data), closing CTA.
 // Scope: Server components, no motion; copy in i18n/offer.ts.
 import Link from "next/link";
@@ -30,13 +30,13 @@ function SectionHeader({
   );
 }
 
-export function LeadLeaks({ locale = "en" }: SectionProps) {
+export function AgentUseCases({ locale = "en" }: SectionProps) {
   const copy = offerCopy[locale].problem;
   return (
-    <section className={styles.section} aria-labelledby="lead-leaks-title">
+    <section id="what-we-build" className={styles.section} aria-labelledby="what-we-build-title">
       <Container wide>
         <div className={styles.inner}>
-          <SectionHeader id="lead-leaks-title" label={copy.label} heading={copy.heading} />
+          <SectionHeader id="what-we-build-title" label={copy.label} heading={copy.heading} />
           <ul className={`${onestText.className} ${styles.grid}`}>
             {copy.items.map((item) => (
               <li key={item.title} className={styles.card}>
