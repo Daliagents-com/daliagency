@@ -1,7 +1,8 @@
 // Purpose: Copy for the home conversion path - messenger CTAs, which agents
 // we build, how the pilot works, the main offer, FAQ, and the closing CTA.
-// Scope: Main offer is custom agent development (fixed build from $1,900,
-// 30-day pilot, invoice after the acceptance test - same terms as /hire).
+// Scope: Main offer is custom agent development - a working agent in 14
+// days or no payment (fixed build from $1,900, invoice after the acceptance
+// test - same terms as /hire).
 // Packaged Starter, Agent Care and Rescue stay as secondary options.
 import type { Locale } from "@/i18n/config";
 
@@ -81,8 +82,8 @@ export const offerCopy: Record<Locale, OfferCopy> = {
           body: "30 minutes with the person who builds the system. We rank three workflows by return and give you a fixed price range.",
         },
         {
-          title: "30-day pilot",
-          body: "We build the agent inside your tools and run it on real data. You see every action and every rule before anything goes live.",
+          title: "A working agent in 14 days",
+          body: "We build the agent inside your tools and run it on your real data. You see every action and every rule before anything goes live.",
         },
         {
           title: "Pay after the test",
@@ -103,7 +104,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         "Acceptance test written before we build",
         "You own the code, prompts and data",
       ],
-      pilot: "30-day fixed-scope pilot. The invoice waits until the written test passes.",
+      pilot: "A working agent in 14 days, or you don't pay. The invoice waits until the written test passes.",
       otherTitle: "Smaller start or ongoing support?",
       otherBody: "Ready-made agent for one narrow task - from $199/mo, setup included. Monitoring and improvement of live agents - from $390/mo. Rescue of AI-built products - from $1,900.",
       otherLink: "See all solutions",
@@ -118,7 +119,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         },
         {
           title: "How long does it take?",
-          body: "The pilot has a fixed scope and runs for 30 days, including the acceptance test.",
+          body: "14 days from the start to a working agent on your real data, including the acceptance test. Larger systems are split into 14-day stages, each with its own test.",
         },
         {
           title: "What if the agent fails the test?",
@@ -140,7 +141,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
     },
     final: {
       heading: "Name one process that eats your team's time.",
-      body: "In a free 30-minute audit we rank three workflows by return and give you a fixed price range.",
+      body: "In a free 30-minute audit we pick the workflow with the best return. 14 days later an agent is doing it.",
     },
   },
   ru: {
@@ -190,8 +191,8 @@ export const offerCopy: Record<Locale, OfferCopy> = {
           body: "30 минут с тем, кто строит систему. Ранжируем три процесса по отдаче и даём фиксированный диапазон цены.",
         },
         {
-          title: "Пилот 30 дней",
-          body: "Строим агента в ваших инструментах и запускаем на реальных данных. Вы видите каждое действие и каждое правило до запуска.",
+          title: "Работающий агент за 14 дней",
+          body: "Строим агента в ваших инструментах и запускаем на ваших реальных данных. Вы видите каждое действие и каждое правило до запуска.",
         },
         {
           title: "Оплата после теста",
@@ -212,7 +213,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         "Приёмочный тест написан до начала разработки",
         "Код, промпты и данные принадлежат вам",
       ],
-      pilot: "Пилот 30 дней с фиксированным объёмом. Счёт ждёт, пока не пройден письменный тест.",
+      pilot: "Работающий агент за 14 дней, или вы не платите. Счёт ждёт, пока не пройден письменный тест.",
       otherTitle: "Начать с малого или нужна поддержка?",
       otherBody: "Готовый агент для одной узкой задачи - от $199/мес, настройка включена. Мониторинг и улучшение работающих агентов - от $390/мес. Доводка продуктов, собранных с AI, - от $1,900.",
       otherLink: "Все решения",
@@ -227,7 +228,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         },
         {
           title: "Сколько это занимает?",
-          body: "Пилот с фиксированным объёмом длится 30 дней, включая приёмочный тест.",
+          body: "14 дней от старта до работающего агента на ваших реальных данных, включая приёмочный тест. Большие системы делим на этапы по 14 дней, у каждого свой тест.",
         },
         {
           title: "Что если агент не пройдёт тест?",
@@ -249,7 +250,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
     },
     final: {
       heading: "Назовите один процесс, который съедает время команды.",
-      body: "На бесплатном 30-минутном аудите мы ранжируем три процесса по отдаче и дадим фиксированный диапазон цены.",
+      body: "На бесплатном 30-минутном аудите выберем процесс с наибольшей отдачей. Через 14 дней его будет выполнять агент.",
     },
   },
   ge: {
@@ -299,8 +300,8 @@ export const offerCopy: Record<Locale, OfferCopy> = {
           body: "30 წუთი იმ ადამიანთან, ვინც სისტემას აშენებს. ვალაგებთ სამ პროცესს სარგებლის მიხედვით და გაძლევთ ფიქსირებულ ფასის დიაპაზონს.",
         },
         {
-          title: "30-დღიანი პილოტი",
-          body: "ვაშენებთ აგენტს თქვენს ინსტრუმენტებში და ვუშვებთ რეალურ მონაცემებზე. ხედავთ ყველა ქმედებას და წესს გაშვებამდე.",
+          title: "მომუშავე აგენტი 14 დღეში",
+          body: "ვაშენებთ აგენტს თქვენს ინსტრუმენტებში და ვუშვებთ თქვენს რეალურ მონაცემებზე. ხედავთ ყველა ქმედებას და წესს გაშვებამდე.",
         },
         {
           title: "გადახდა ტესტის შემდეგ",
@@ -321,7 +322,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         "მიღების ტესტი იწერება დაწყებამდე",
         "კოდი, პრომპტები და მონაცემები თქვენია",
       ],
-      pilot: "30-დღიანი პილოტი ფიქსირებული მოცულობით. ინვოისი ელოდება წერილობითი ტესტის ჩაბარებას.",
+      pilot: "მომუშავე აგენტი 14 დღეში, ან არ იხდით. ინვოისი ელოდება წერილობითი ტესტის ჩაბარებას.",
       otherTitle: "მცირედით დაწყება ან მხარდაჭერა?",
       otherBody: "მზა აგენტი ერთი ვიწრო ამოცანისთვის - $199/თვე-დან, დაყენება შედის. მომუშავე აგენტების მონიტორინგი და გაუმჯობესება - $390/თვე-დან. AI-ით აწყობილი პროდუქტების გამართვა - $1,900-დან.",
       otherLink: "ყველა გადაწყვეტა",
@@ -336,7 +337,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         },
         {
           title: "რამდენ ხანს გრძელდება?",
-          body: "ფიქსირებული მოცულობის პილოტი 30 დღე გრძელდება, მიღების ტესტის ჩათვლით.",
+          body: "14 დღე დაწყებიდან მომუშავე აგენტამდე თქვენს რეალურ მონაცემებზე, მიღების ტესტის ჩათვლით. დიდ სისტემებს ვყოფთ 14-დღიან ეტაპებად, თითოეულს თავისი ტესტით.",
         },
         {
           title: "რა მოხდება, თუ აგენტი ტესტს ვერ ჩააბარებს?",
@@ -358,7 +359,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
     },
     final: {
       heading: "დაასახელეთ ერთი პროცესი, რომელიც გუნდის დროს ჭამს.",
-      body: "უფასო 30-წუთიან აუდიტზე ვალაგებთ სამ პროცესს სარგებლის მიხედვით და გაძლევთ ფიქსირებულ ფასის დიაპაზონს.",
+      body: "უფასო 30-წუთიან აუდიტზე ვირჩევთ ყველაზე მომგებიან პროცესს. 14 დღის შემდეგ მას აგენტი შეასრულებს.",
     },
   },
   arm: {
@@ -408,8 +409,8 @@ export const offerCopy: Record<Locale, OfferCopy> = {
           body: "30 րոպե այն մարդու հետ, ով կառուցում է համակարգը։ Դասավորում ենք երեք գործընթաց ըստ օգուտի և տալիս ֆիքսված գնային միջակայք։",
         },
         {
-          title: "30-օրյա պիլոտ",
-          body: "Կառուցում ենք գործակալը ձեր գործիքներում և գործարկում իրական տվյալների վրա։ Դուք տեսնում եք յուրաքանչյուր գործողություն և կանոն մինչև գործարկումը։",
+          title: "Աշխատող գործակալ 14 օրում",
+          body: "Կառուցում ենք գործակալը ձեր գործիքներում և գործարկում ձեր իրական տվյալների վրա։ Դուք տեսնում եք յուրաքանչյուր գործողություն և կանոն մինչև գործարկումը։",
         },
         {
           title: "Վճարում թեստից հետո",
@@ -430,7 +431,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         "Ընդունման թեստը գրվում է մինչև մշակումը",
         "Կոդը, պրոմպտերը և տվյալները ձերն են",
       ],
-      pilot: "30-օրյա պիլոտ ֆիքսված ծավալով։ Հաշիվը սպասում է, մինչև գրավոր թեստն անցնի։",
+      pilot: "Աշխատող գործակալ 14 օրում, կամ չեք վճարում։ Հաշիվը սպասում է, մինչև գրավոր թեստն անցնի։",
       otherTitle: "Սկսել փոքրից կամ պետք է աջակցություն։",
       otherBody: "Պատրաստի գործակալ մեկ նեղ խնդրի համար՝ $199/ամիս-ից, կարգավորումը ներառված է։ Աշխատող գործակալների մոնիտորինգ և բարելավում՝ $390/ամիս-ից։ AI-ով հավաքված արտադրանքի կարգավորում՝ $1,900-ից։",
       otherLink: "Բոլոր լուծումները",
@@ -445,7 +446,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
         },
         {
           title: "Որքան ժամանակ է տևում։",
-          body: "Ֆիքսված ծավալով պիլոտը տևում է 30 օր՝ ներառյալ ընդունման թեստը։",
+          body: "14 օր մեկնարկից մինչև աշխատող գործակալ ձեր իրական տվյալների վրա՝ ներառյալ ընդունման թեստը։ Մեծ համակարգերը բաժանում ենք 14-օրյա փուլերի, յուրաքանչյուրը՝ իր թեստով։",
         },
         {
           title: "Ի՞նչ, եթե գործակալը թեստը չանցնի։",
@@ -467,7 +468,7 @@ export const offerCopy: Record<Locale, OfferCopy> = {
     },
     final: {
       heading: "Անվանեք մեկ գործընթաց, որը խլում է թիմի ժամանակը։",
-      body: "Անվճար 30 րոպեանոց աուդիտում կդասավորենք երեք գործընթաց ըստ օգուտի և կտանք ֆիքսված գնային միջակայք։",
+      body: "Անվճար 30 րոպեանոց աուդիտում կընտրենք ամենաշահավետ գործընթացը։ 14 օր անց այն կկատարի գործակալը։",
     },
   },
 };

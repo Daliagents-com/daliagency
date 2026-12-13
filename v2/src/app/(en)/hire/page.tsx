@@ -11,7 +11,7 @@ import { allSolutions } from "@/Components/Solutions/solutionContent";
 
 const title = "Hire an AI Agent Agency - Dali";
 const description =
-  "How hiring Dali works: a free workflow audit, one fixed-scope 30-day pilot with a single acceptance test, and a production handoff where you own the code, prompts, and data.";
+  "How hiring Dali works: a free workflow audit, one fixed-scope 14-day pilot with a single acceptance test, and a production handoff where you own the code, prompts, and data.";
 const pageUrl = absoluteUrl("/hire");
 const siteUrl = DALI_ORG.url;
 
@@ -74,7 +74,7 @@ const steps = [
   },
   {
     name: "One fixed-scope pilot",
-    text: "A 30-day build with a fixed price quoted after the audit and one acceptance test agreed before work starts. If the test does not pass, you do not roll it out.",
+    text: "A 14-day build with a fixed price quoted after the audit and one acceptance test agreed before work starts. If the test does not pass, you do not roll it out.",
   },
   {
     name: "Production and handoff",

@@ -232,7 +232,7 @@ export const englishSolutionsBundle = {
             "No. The best fit is a team with one repetitive workflow that already happens often enough to justify real operational cleanup and automation.",
         },
         {
-          question: "What does the 30-day scope actually cover?",
+          question: "What does the 14-day scope actually cover?",
           answer:
             "One focused workflow. We choose the highest-friction path, build the operational logic around it, and get that system live before considering anything wider.",
         },
@@ -262,7 +262,7 @@ export const englishSolutionsBundle = {
       kicker: "Contact",
       title: "Start with the workflow that costs the most attention today.",
       body:
-        "Dali audits the workflow, proposes the approval model, and shows what can realistically go live in a focused 30-day engagement.",
+        "Dali audits the workflow, proposes the approval model, and shows what can realistically go live in a focused 14-day engagement.",
       cta: "Start a workflow audit",
     },
   },
