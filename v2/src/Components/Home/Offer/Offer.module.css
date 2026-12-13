@@ -1,0 +1,352 @@
+/* Home conversion path: lead leaks, how it works, main offer, FAQ, final CTA.
+   Light editorial sections on site tokens; the final CTA is a dark band.
+   Text colors stay at or above WCAG AA (muted #687170 on #FCFCFA). */
+
+.section {
+  position: relative;
+  z-index: 3;
+  background: var(--background, #fcfcfa);
+  padding: clamp(3.25rem, 6.5vw, 6rem) 0;
+  border-top: 1px solid color-mix(in srgb, var(--text) 8%, transparent);
+}
+
+.inner {
+  max-width: 68rem;
+  margin-inline: auto;
+  padding-inline: clamp(6px, 1vw, 16px);
+}
+
+.header {
+  max-width: 44rem;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.kicker {
+  margin-bottom: 1rem;
+}
+
+.heading {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(1.65rem, 2.9vw, 2.45rem);
+  font-weight: 600;
+  letter-spacing: -0.038em;
+  line-height: 1.2;
+  text-wrap: pretty;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 860px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+.card {
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  background: #fff;
+  padding: 1.35rem 1.35rem 1.5rem;
+}
+
+.stepNumber {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-technical);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.cardTitle {
+  margin: 0 0 0.5rem;
+  color: var(--text);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.cardBody {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+/* --- Main offer ---------------------------------------------------- */
+
+.offer {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 860px) {
+  .offer {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+.offerMain {
+  border: 1.5px solid var(--accent);
+  background: #fff;
+  padding: clamp(1.4rem, 3vw, 2.25rem);
+}
+
+.offerName {
+  margin: 0 0 0.5rem;
+  color: var(--text);
+  font-size: 1.35rem;
+  font-weight: 600;
+}
+
+.offerPrice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.85rem;
+  margin: 0 0 1.25rem;
+  color: var(--accent);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.offerPriceNote {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.includes {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.includes li {
+  position: relative;
+  padding-left: 1.6rem;
+  color: var(--text);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.includes li::before {
+  position: absolute;
+  top: 0.05rem;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+  content: "✓";
+}
+
+.pilot {
+  margin: 0 0 1.5rem;
+  padding: 0.85rem 1rem;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.offerOther {
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  padding: 1.35rem;
+}
+
+.textLink {
+  display: inline-block;
+  margin-top: 0.9rem;
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* --- FAQ ----------------------------------------------------------- */
+
+.faq {
+  display: grid;
+  max-width: 52rem;
+  border-top: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+}
+
+.faqItem {
+  border-bottom: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  padding: 1.1rem 0;
+}
+
+.faqItem .cardBody {
+  margin-top: 0.65rem;
+  max-width: 44rem;
+}
+
+.faqQuestion {
+  cursor: pointer;
+  color: var(--text);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+  list-style-position: outside;
+}
+
+.faqQuestion:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* --- Final CTA band ------------------------------------------------ */
+
+.final {
+  position: relative;
+  z-index: 3;
+  background: var(--accent);
+  color: #fff;
+  padding: clamp(3.5rem, 7vw, 6.5rem) 0;
+}
+
+.finalHeading {
+  max-width: 44rem;
+  margin: 0 0 1rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.038em;
+  line-height: 1.15;
+}
+
+.finalBody {
+  max-width: 38rem;
+  margin: 0 0 2rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  line-height: 1.5;
+}
+
+/* --- CTA row (shared by hero, offer, final band) ------------------- */
+
+.ctaBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.ctaBlock[data-align="center"] {
+  align-items: center;
+  text-align: center;
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.ctaBlock[data-align="center"] .ctaRow {
+  justify-content: center;
+}
+
+.ctaPrimary,
+.ctaSecondary {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.4rem;
+  font-family: var(--font-ui);
+  font-size: 0.98rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.ctaPrimary {
+  background: var(--accent);
+  color: #fff;
+}
+
+.ctaPrimary:hover {
+  background: var(--accent-hover);
+}
+
+.ctaSecondary {
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+}
+
+.ctaSecondary:hover {
+  background: var(--accent-soft);
+}
+
+.ctaLink {
+  color: var(--accent);
+  font-size: 0.98rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ctaNote {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.ctaPrimary:focus-visible,
+.ctaSecondary:focus-visible,
+.ctaLink:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Dark band variant */
+.ctaBlock[data-tone="dark"] .ctaPrimary {
+  background: #fff;
+  color: var(--accent);
+}
+
+.ctaBlock[data-tone="dark"] .ctaPrimary:hover {
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.ctaBlock[data-tone="dark"] .ctaSecondary {
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #fff;
+}
+
+.ctaBlock[data-tone="dark"] .ctaSecondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ctaBlock[data-tone="dark"] .ctaLink {
+  color: #fff;
+}
+
+.ctaBlock[data-tone="dark"] .ctaNote {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ctaPrimary,
+  .ctaSecondary {
+    transition: none;
+  }
+}
